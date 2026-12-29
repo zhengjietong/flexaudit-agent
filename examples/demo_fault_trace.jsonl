@@ -1,0 +1,7 @@
+{"trace_id": "81584b164e4e41a6", "span": "ingest", "status": "ok", "attributes": {"source": "data/sample_day.csv", "rows": 24}, "duration_ms": 0.272}
+{"trace_id": "81584b164e4e41a6", "span": "audit.fluid_vs_constrained", "status": "ok", "attributes": {"fluid_value_cny": 120739.52, "constrained_value_cny": 63394.69, "overestimation_pct": 90.46}, "duration_ms": 22.431}
+{"trace_id": "81584b164e4e41a6", "span": "draft", "status": "ok", "attributes": {"fault_injected": "demo only: overestimation_pct corrupted in draft", "source": "template"}, "duration_ms": 0.075}
+{"trace_id": "81584b164e4e41a6", "span": "guard.verify_numbers", "status": "ok", "attributes": {"passed": false, "rejected": [142.7]}, "duration_ms": 0.116}
+{"trace_id": "81584b164e4e41a6", "span": "guard.reject_and_repair", "status": "ok", "duration_ms": 0.0, "attributes": {"rejected_numbers": [142.7], "action": "discarded draft, emitted verified template report"}}
+{"trace_id": "81584b164e4e41a6", "span": "guard.reverify", "status": "ok", "duration_ms": 0.0, "attributes": {"passed": true}}
+{"trace_id": "81584b164e4e41a6", "span": "futureagi.evaluate", "status": "ok", "attributes": {"keyword": "90.5%", "status": "skipped", "reason": "agent-learning-kit not installed (ModuleNotFoundError)", "hint": "pip install agent-learning-kit==0.3.8", "observe_configured": false}, "duration_ms": 0.256}

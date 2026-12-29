@@ -1,0 +1,5 @@
+{"trace_id": "435710508ff04eb7", "span": "ingest", "status": "ok", "attributes": {"source": "data/sample_day.csv", "rows": 24}, "duration_ms": 0.238}
+{"trace_id": "435710508ff04eb7", "span": "audit.fluid_vs_constrained", "status": "ok", "attributes": {"fluid_value_cny": 120739.52, "constrained_value_cny": 63394.69, "overestimation_pct": 90.46}, "duration_ms": 21.278}
+{"trace_id": "435710508ff04eb7", "span": "draft", "status": "ok", "attributes": {"source": "template"}, "duration_ms": 0.063}
+{"trace_id": "435710508ff04eb7", "span": "guard.verify_numbers", "status": "ok", "attributes": {"passed": true, "rejected": []}, "duration_ms": 0.109}
+{"trace_id": "435710508ff04eb7", "span": "futureagi.evaluate", "status": "ok", "attributes": {"keyword": "90.5%", "status": "skipped", "reason": "agent-learning-kit not installed (ModuleNotFoundError)", "hint": "pip install agent-learning-kit==0.3.8", "observe_configured": false}, "duration_ms": 0.204}
