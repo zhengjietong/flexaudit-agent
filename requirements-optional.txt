@@ -1,0 +1,3 @@
+# Optional only. The core agent runs on the Python standard library.
+# Future AGI local evaluators (docs.futureagi.com/docs/sdk):
+agent-learning-kit==0.3.8
