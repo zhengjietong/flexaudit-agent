@@ -1,0 +1,11 @@
+{
+  "provenance": "Author's prior 365-day public-data simulation of compute-power flexibility (fluid vs checkpoint/ramp-constrained model). Aggregate statistics copied programmatically from the simulation output; the full daily series is not redistributed here.",
+  "n_days": 365,
+  "fluid_value_cny_per_day_median": 15949.1,
+  "real_value_cny_per_day_median": 10786.5,
+  "overestimation_pct_median": 56.7,
+  "overestimation_pct_q25": 40.4,
+  "overestimation_pct_q75": 120.4,
+  "days_overestimation_above_100pct": 94,
+  "annual_overestimation_pct": 49.2
+}
